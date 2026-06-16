@@ -1,0 +1,10 @@
+{
+  "name": "LedgerZen",
+  "description": "AI-powered custom expense analyst, smart budgeting alert engine, real-time custom exchange rate quotations, intelligent portfolios, and visual wealth forecasting dashboard with secure biometric simulations.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
